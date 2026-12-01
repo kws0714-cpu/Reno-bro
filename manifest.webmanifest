@@ -1,11 +1,11 @@
 {
-  "name": "RENO PRO v4.6 | 인테리어 현장 관리",
+  "name": "RENO PRO R4",
   "short_name": "RENO PRO",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#edf2f0",
-  "theme_color": "#163b39",
+  "background_color": "#202923",
+  "theme_color": "#202923",
   "icons": [
     {
       "src": "icon-192.png",
